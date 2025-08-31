@@ -1,0 +1,522 @@
+* {
+    font-family: 'poppins', sans-serif;
+}
+
+:root {
+    --a: #636669;
+    --b: #001973;
+}
+
+.heading {
+    background-image: url(../images/world-dotted-map.png);
+    background-size: cover;
+    background-color: #0e1d34;
+    height: 679.2px;
+}
+
+.nav {
+    background-color: transparent !important;
+    margin: 20px;
+}
+
+.logo a {
+    font-weight: 900;
+    color: white;
+    font-size: 30px;
+}
+
+.logo a:hover {
+    color: white;
+}
+
+.navigation a {
+    color: rgb(159 165 174);
+    margin: 0 10px;
+    font-weight: 500;
+}
+
+.navigation a:hover {
+    color: #fff;
+}
+
+.navigate {
+    display: flex;
+    justify-content: end;
+    width: auto;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+    color: #fff;
+}
+
+.hero-img img {
+    width: 526px;
+    position: absolute;
+    right: 0;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.text h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.text p {
+    font-size: 15px;
+    font-weight: 400;
+    color: #fff;
+}
+
+.text form {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.text form input {
+    width: 100%;
+    font-size: 16px;
+    border: none;
+    outline: none;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+}
+
+.stats-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.stats h2 {
+    color: #fff;
+    font-weight: 700;
+}
+
+.stats p {
+    font-weight: 700;
+}
+
+.stats .line {
+    background-color: #0d6efd;
+    width: 20px;
+    height: 3px;
+    margin-bottom: 9px;
+}
+
+.boxText {
+    cursor: pointer;
+}
+
+.boxText:hover {
+    --a: #0d42ff;
+    --b: #0d42ff;
+}
+
+.boxText h5 {
+    color: var(--b);
+    font-weight: 800;
+}
+
+.boxText p {
+    color: #636669;
+    font-size: 15px;
+    margin-bottom: 0.5rem;
+}
+
+.boxText span {
+    color: var(--a);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.left h2 {
+    color: #001973;
+    font-weight: 800;
+}
+
+.left h5 {
+    color: #001973;
+    font-weight: 750;
+}
+
+.left p {
+    font-size: 15px;
+}
+
+.service-heading h2 {
+    color: #001973;
+    font-weight: 700;
+}
+
+.service-card h5 {
+    color: var(--b);
+    font-weight: 700;
+}
+
+.service-card p {
+    color: #636669;
+    font-size: 15px;
+}
+
+.service-card>div:hover {
+    --b: #0d42ff;
+    cursor: pointer;
+}
+
+.featuresBox h4 {
+    color: #001973;
+    font-weight: 800;
+}
+
+.featuresBox p {
+    color: #636669;
+}
+
+.price-box {
+    width: 416px;
+    padding: 60px 40px;
+}
+
+.price-box h6 {
+    color: #001973;
+    font-weight: 700;
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+
+.price h1 {
+    color: #0d42ff;
+}
+
+.price p {
+    font-size: 22px;
+    margin-top: 18px;
+    margin-bottom: 0;
+    color: #909294;
+}
+
+.price-features {
+    padding: 20px 0;
+    margin-bottom: 16px;
+}
+
+.price-features p {
+    color: #636669;
+}
+
+.BuyNowBtn1,
+.BuyNowBtn2 {
+    font-size: 16px;
+    font-weight: 600;
+    padding: 10px 35px;
+    border-radius: 25px;
+}
+
+.accordion-header {
+    background-color: #f6f6f7;
+}
+
+.accordion-item:first-of-type>.accordion-header .accordion-button {
+    background-color: #f6f6f7;
+}
+
+.accordion-button {
+    background-color: #f6f6f7;
+}
+
+.accordion-button:focus {
+    z-index: 3;
+    outline: 0;
+    box-shadow: none
+}
+
+.question {
+    color: #001973;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.question:hover {
+    color: #1447ff;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #f6f6f7;
+}
+
+.footer-about h3 {
+    color: #fff;
+    font-weight: 800;
+}
+
+.footer-about p {
+    color: #fff;
+}
+
+.social-icons {
+    height: 40px;
+}
+
+.social-icons i {
+    color: #878e9a;
+    line-height: normal;
+}
+
+.social-icons i:hover {
+    color: #fff;
+    cursor: pointer;
+}
+
+.footer-service h6 {
+    color: #fff;
+    font-weight: 800;
+}
+
+.footer-service p {
+    color: #9fa5ae;
+    cursor: pointer;
+}
+
+.footer-service p:hover {
+    color: #fff;
+}
+
+.footer-contactUs p {
+    color: #fff;
+    cursor: text;
+}
+
+.copyright p {
+    color: #fff;
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 6px;
+}
+
+.about-background {
+    height: 364.4px;
+    width: 100%;
+    background-color: #0e1d34;
+    opacity: 0.7;
+    position: absolute;
+    right: 0;
+}
+
+.about-heading {
+    background-image: url(../images/page-title-bg.jpg);
+    background-size: cover;
+    height: 364.4px;
+    opacity: 1;
+}
+
+.about-text {
+    text-align: center;
+    color: #fff;
+    z-index: 1;
+}
+
+.about-text h1 {
+    font-weight: 800;
+}
+
+.line {
+    width: 25px;
+    height: 3px;
+    background-color: #0d42ff;
+    text-align: center;
+}
+
+.figures h1 {
+    font-size: 45px;
+    font-weight: 700;
+    color: #001973;
+    margin-bottom: 4px;
+}
+
+.figures p {
+    font-size: 18px;
+    color: #7a7c7f;
+}
+
+.team-box {
+    width: 414.39px;
+    border: 1px solid color-mix(in srgb, #212529, transparent 90%)
+}
+
+.team-box h6 {
+    color: #001973;
+    font-weight: 800;
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.team-box> :nth-child(3) {
+    color: color-mix(in srgb, #212529, transparent 20%);
+    font-size: 13px;
+}
+
+.team-box> :nth-child(4) {
+    color: color-mix(in srgb, #212529, transparent 40%);
+    font-size: 14px;
+}
+
+.reach-icons i {
+    color: #a6a8a9;
+    cursor: pointer;
+}
+
+.reach-icons i:hover {
+    color: #0d42ff;
+}
+
+.price-bar {
+    height: 227px;
+    padding: 40px 80px;
+}
+
+.price-bar h4 {
+    font-weight: 800;
+    color: #001973;
+}
+
+.price-bar h1 {
+    color: #0d42ff;
+    font-size: 44px;
+}
+
+.price-bar> :nth-child(2) p {
+    color: #a6a8a9;
+    font-size: 20px;
+    margin-top: 22px;
+    margin-bottom: 0px;
+}
+
+.price-bar button {
+    padding: 12px 40px;
+    font-size: 17px;
+    background-color: #0d42ff;
+}
+
+.price-bar button:hover {
+    background-color: #0d42ff;
+}
+
+.price-barMiddle {
+    height: 227px;
+    padding: 40px 80px;
+    background-color: #0d42ff;
+}
+
+.price-barMiddle h4 {
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.price-barMiddle h1 {
+    color: #ffffff;
+    font-size: 44px;
+}
+
+.price-barMiddle> :nth-child(2) p {
+    color: #ffffff;
+    font-size: 20px;
+    margin-top: 22px;
+    margin-bottom: 0px;
+}
+
+.price-barMiddle button {
+    padding: 12px 40px;
+    font-size: 17px;
+    border: 2px solid white;
+    background-color: #0d42ff;
+}
+
+.price-barMiddle button:hover{
+    background-color: #ffffff;
+    color: #0d42ff;
+}
+
+.map{
+    height: 300px;
+}
+
+.contact-icons{
+    font-size: 20px;
+    color: #fff;
+    width: 44px;
+    height: 44px;
+    background-color: #0d42ff;
+    border-radius: 4px;
+    margin-right: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contactDetails h5{
+    font-size: 18px;
+    font-weight: 800;
+    color: #001973;
+    margin-bottom: 5px;
+}
+
+.contactDetails p{
+    font-size: 14px;
+    margin-bottom: 0px;
+}
+
+.nameEmail{
+    display: flex;
+    justify-content: space-between;
+}
+
+.nameEmail input{
+    width: 416px;
+    height: 42.6px;
+    padding: 10px 15px;
+    color: #212529;
+    border: 1px solid color-mix(in srgb, #212529, transparent 80%);
+    font-size: 14px;
+}
+
+.subject input{
+    width: 100%;
+    height: 42.6px;
+    padding: 10px 15px;
+    color: #212529;
+    border: 1px solid color-mix(in srgb, #212529, transparent 80%);
+    font-size: 14px;
+}
+
+.message textarea{
+    width: 100%;
+    padding: 10px 15px;
+    color: #212529;
+    border: 1px solid color-mix(in srgb, #212529, transparent 80%);
+    font-size: 14px;
+}
+
+.form button{
+    padding: 10px 30px;
+}
